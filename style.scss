@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: satoshi-light;
+}
+
+@mixin flex-center($x, $y) {
+  display: flex;
+  justify-content: $x;
+  align-items: $y;
+}
+
+@font-face {
+  font-family: satoshi-black;
+  src: url("./Fonts/Satoshi-Black.otf");
+}
+@font-face {
+  font-family: satoshi-light;
+  src: url("./Fonts/Satoshi-light.otf");
+}
+
+@font-face {
+  font-family: satoshi-medium;
+  src: url("./Fonts/Satoshi-Medium.otf");
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #fff8ed;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+
+  nav {
+    font-family: satoshi-medium;
+    padding: 1rem 4.5rem;
+    @include flex-center(space-between, center);
+
+    .first {
+      @include flex-center(center, center);
+      height: 100%;
+      gap: 1.1rem;
+
+      a {
+        color: rgb(87, 84, 84);
+        text-decoration: none;
+      }
+    }
+
+    .second {
+      font-family: satoshi-medium;
+      font-weight: 600;
+      font-size: 22px;
+    }
+
+    .third {
+      @include flex-center(center, center);
+      gap: 1.2rem;
+      a {
+        color: rgb(87, 84, 84);
+        text-decoration: none;
+      }
+
+      button {
+        background-color: black;
+        border: none;
+        color: white;
+        padding: 0.9rem 1.2rem;
+        border-radius: 23px;
+        font-size: 13px;
+      }
+    }
+  }
+
+  .hero-part {
+    font-family: satoshi-light;
+    padding: 2rem;
+    .text-part {
+      @include flex-center(center, center);
+      padding: 3rem 0 0 0;
+      gap: 1rem;
+      flex-direction: column;
+      h1:first-child {
+        font-family: "Instrument Serif", serif;
+        font-weight: 400;
+        font-size: 4rem;
+        text-align: center;
+      }
+
+      h1:nth-child(2) {
+        font-family: satoshi-medium;
+        text-align: center;
+        font-size: 4em;
+      }
+      p {
+        color: rgb(100, 97, 97);
+      }
+      button {
+        color: white;
+        background-color: black;
+        padding: 1rem 1.2rem;
+        border: none;
+        border-radius: 1.5rem;
+      }
+    }
+
+    .cards {
+      @include flex-center(start, center);
+      padding: 1.5rem;
+      perspective: 1100px;
+      overflow: hidden;
+
+      .card {
+        height: 22rem;
+        background-color: red;
+        border-radius: 1rem;
+        box-shadow: 10px 2px 22px gray;
+      }
+
+      .card1 {
+        transform: rotateY(60deg);
+        width: 280px;
+        background-image: url(https://framerusercontent.com/images/sHEb4U6G3rUiHgH4ZDlRM19I5S4.jpeg?scale-down-to=1024);
+        background-size: cover;
+        background-position: center center;
+      }
+
+      .card2 {
+        height: 19.5rem;
+        width: 300px;
+        transform: rotateY(40deg);
+        background-image: url(https://framerusercontent.com/images/QxNLs6KRLKF2Ez6aHcc8gZgMHFI.jpeg?scale-down-to=1024);
+        background-size: cover;
+        background-position: center;
+      }
+
+      .card3 {
+        height: 17.5rem;
+        width: 300px;
+        transform: rotateY(28deg);
+        background-image: url(https://framerusercontent.com/images/2oXDTiWOk4Nv4eP6dJOIJaKnvE.jpeg?scale-down-to=1024);
+        background-size: cover;
+        background-position: center;
+      }
+      .card4 {
+        width: 315px;
+        height: 16.8rem;
+        background-image: url("./Yash.jpg");
+        background-size: cover;
+        background-position: center;
+        box-shadow: 0px 0px 10px gray;
+      }
+      .card5 {
+        width: 280px;
+        height: 17.4rem;
+        transform: rotateY(-30deg);
+        background-size: cover;
+        background-position: center;
+        background-image: url(https://framerusercontent.com/images/Pce8zh8gSMxh8wVYEHEOy4SvVc.jpeg?scale-down-to=1024);
+        box-shadow: -10px 5px 22px gray;
+      }
+      .card6 {
+        height: 19rem;
+        width: 280px;
+        transform: rotateY(-40deg);
+        background-image: url(https://framerusercontent.com/images/57FQ23G8YHiC363dq9ZuPtwr0.jpeg?scale-down-to=1024);
+        background-size: cover;
+        background-position: center;
+        box-shadow: -10px 5px 22px gray;
+      }
+      .card7 {
+        transform: rotateY(-60deg);
+        width: 280px;
+        background-image: url(https://framerusercontent.com/images/U9l9kstfWWpRl449CvhR4d0JeT0.jpeg?scale-down-to=1024);
+        background-size: cover;
+        background-position: center center;
+        box-shadow: -10px 5px 22px gray;
+      }
+    }
+
+    .text-cards {
+      max-height: 3rem;
+      @include flex-center(center, center);
+      gap: 3rem;
+      padding: 5rem 10rem;
+
+      .text-card {
+        text-align: center;
+        font-family: satoshi-light;
+        flex-grow: 1;
+        padding: 1rem;
+        border-right: 1px solid #666666;
+
+        p:first-child {
+          font-family: satoshi-medium;
+          font-weight: 600;
+          margin-bottom: 12px;
+          font-size: 1.2rem;
+        }
+        p:nth-child(2) {
+          font-size: 0.9rem;
+          color: #414141;
+        }
+      }
+      .text-card:last-child {
+        border: none;
+      }
+    }
+
+    .sec-hero-text {
+      padding: 10rem 3rem;
+      text-align: center;
+      h1 {
+        font-size: 3rem;
+        font-family: satoshi-medium;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+    }
+  }
+
+  .image-with-text {
+    height: 60%;
+    width: 100%;
+    padding: 0 4rem;
+    .img {
+      height: 100%;
+      padding: 2rem;
+      @include flex-center(flex-end, flex-start);
+      flex-direction: column;
+      width: inherit;
+      background-image: url(https://framerusercontent.com/images/IM3cQTNMMpPRboiNWrSc0mhJv4s.jpeg?scale-down-to=2048);
+      background-position: center center;
+      background-size: cover;
+      border-radius: 1rem;
+      box-shadow: 0px -20px 3rem inset black ;
+      color: white;
+
+      h2 {
+        font-size: 1.8rem;
+        font-weight: bold;
+        font-family: satoshi-medium;
+      }
+      p {
+        color: rgb(158, 154, 154);
+      }
+    }
+  }
+}
